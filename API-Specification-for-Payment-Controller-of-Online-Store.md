@@ -15,7 +15,7 @@ It returns Stripe session id as a String for futher checkout procedure.
 |-----------|----|-------|----------|-------------|
 | successlUrl | body | string | true | URL to redirect a customer to if payment succeeds. |
 | cancelUrl| body | string | true | URL to redirect a customer to if payment fails. |
-| orderID | body | int| true | ID of the order the customer is paying for. |
+| orderUUID | body | String| true | ID of the order the customer is paying for. |
 
 **Request Example:**
 
