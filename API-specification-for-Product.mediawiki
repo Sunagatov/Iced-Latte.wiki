@@ -1,4 +1,6 @@
-1. Получить список всех активных продуктов постранично с пагинацией, отсортированных по цене:
+API for FRONT-END
+
+1. Получить список всех продуктов постранично с пагинацией, отсортированных по переданному атрибуту:
 
     HTTP Method: GET
 
@@ -17,21 +19,24 @@
     {
       "content": [
         {
-          "id": 1,
-          "name": "Product 1",
-          "description": "Description of product 1",
+          "id": "3dc8d76a-d892-4875-8e97-ca4240929c4a",
+          "name": "Arabica",
+          "description": "Arabica is a type of coffee beans growing on a coffee tree up to 6-7 meters high. The grains can be distinguished by their 
+                          convex, oblong shape, sweetish taste and strong aroma of essential oils. The finished drink is sweet and aromatic, and the 
+                          caffeine content does not exceed 1.5%.",
           "price": {
-            "amount": 20.00,
+            "amount": 3.00,
             "currency": "USD"
           },
           "quantity": 10
         },
         {
-          "id": 2,
-          "name": "Product 2",
-          "description": "Description of product 2",
+          "id": "5f561767-c8d9-4cf2-ab10-e1b04c71ce52",
+          "name": "Robusta",
+          "description": "A kind of coffee for true connoisseurs of strength - grains contain a lot of caffeine. 
+                          Robusta has a simpler, bitter and strong taste.",
           "price": {
-            "amount": 10.00,
+            "amount": 2.00,
             "currency": "USD"
           },
           "quantity": 20
@@ -53,3 +58,9 @@
     size                количество продуктов на одной странице запрошенный клиентом
     totalElements       общее число типов продуктов в базе (для удобства пагинации)
     totalPages          количество страниц в базе (при текущем size)
+
+
+
+API for Java client
+
+
