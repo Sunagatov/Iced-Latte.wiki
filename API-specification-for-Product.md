@@ -1,4 +1,4 @@
-API for FRONT-END
+**API for FRONT-END**
 
 1. Получить список всех продуктов постранично с пагинацией, отсортированных по переданному атрибуту:
 
@@ -6,7 +6,7 @@ API for FRONT-END
 
     URL: /api/products
 
-    Query Parameters:
+    _Query Parameters:_
 
 | Parameter          | Type      | Required | Description                    | Valid parameters   | Default  |
 |--------------------|-----------|----------|--------------------------------|--------------------|----------|
@@ -17,6 +17,7 @@ API for FRONT-END
           
 
     Query example:  /api/products?page=0&size=10&sort_attribute=price&sort_direction=desc
+
 
     Return products (json):
 
