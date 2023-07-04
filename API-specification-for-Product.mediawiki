@@ -7,10 +7,13 @@ API for FRONT-END
     URL: /api/products
 
     Query Parameters:
-        page                  номер страницы                               (опциональный, по умолчанию 0)
-        size                  количество продуктов на странице             (опциональный, по умолчанию 50)
-        sort_attribute        поле для сортировки - price, quantity и т.д  (опциональный, по умолчанию price)
-        sort_direction        направление сортировки - asc, desc           (опциональный, по умолчанию desc)
+
+        parameter         type         description                           valid parameters         optional           default
+
+        page              int          номер страницы                        any int >= 0             да                 0
+        size              int          количество продуктов на странице      any int > 0              да                 50
+        sort_attribute    string       поле для сортировки                   price, quantity          да                 price
+        sort_direction    string       направление сортировки                asc, desc                да                 desc
 
     Query example:  /api/products?page=0&size=10&sort_attribute=price&sort_direction=desc
 
