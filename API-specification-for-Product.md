@@ -22,7 +22,7 @@ Return products (json):
 
 ```
 {
-  "content": [
+  "products": [
     {
       "id": "3dc8d76a-d892-4875-8e97-ca4240929c4a",
       "name": "Arabica",
