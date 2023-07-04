@@ -17,7 +17,7 @@ _Query Parameters:_
 | sort_attribute    | string     | false    | sorting attribute              | one of [price, quantity]    | price    |
 | sort_direction    | string     | false    | sorting direction              | one of [asc, desc]          | desc     |
 
-Query example: /api/products?page=0&size=10&sort_attribute=price&sort_direction=desc
+Full query example: /api/products?page=0&size=10&sort_attribute=price&sort_direction=desc
 
 Return products (json):
 
