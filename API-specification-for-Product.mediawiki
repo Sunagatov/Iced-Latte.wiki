@@ -5,14 +5,14 @@
     URL: /api/products
 
     Query Parameters:
-        page - номер страницы (по умолчанию 0)
-        size - количество продуктов на странице (по умолчанию 50)
-        sort_attribute - поле для сортировки (price, quantity и т.д)
-        sort_direction - направление сортировки (asc, desc)
+        page                  номер страницы                               (опциональный, по умолчанию 0)
+        size                  количество продуктов на странице             (опциональный, по умолчанию 50)
+        sort_attribute        поле для сортировки - price, quantity и т.д  (опциональный, по умолчанию price)
+        sort_direction        направление сортировки - asc, desc           (опциональный, по умолчанию desc)
 
     Query example:  /api/products?page=0&size=10&sort_attribute=price&sort_direction=desc
 
-    Return content (json):
+    Return products (json):
 
     {
       "content": [
@@ -42,3 +42,14 @@
       "totalElements": 30,
       "totalPages": 15
     }
+
+    name                название продукта
+    description         описание продукта
+    price               цена продукта
+        amount          цена
+        currency        валюта
+    quantity            количество единиц продукта
+    page                номер страницы запрошенный клиентом
+    size                количество продуктов на одной странице запрошенный клиентом
+    totalElements       общее число типов продуктов в базе (для удобства пагинации)
+    totalPages          количество страниц в базе (при текущем size)
