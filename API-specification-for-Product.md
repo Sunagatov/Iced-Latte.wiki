@@ -129,7 +129,7 @@ class ProductReservation {
      * Количество продукта для бронирования
      */
     @NotNull
-    Integer quantity;
+    Integer reservedQuantity;
 }
 
 
