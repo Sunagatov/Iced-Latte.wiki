@@ -1,4 +1,4 @@
-# API Specification for Product Controller of Online Store
+# API Specification for Product of Online Store
 
 ## API for FRONT-END
 
