@@ -1,4 +1,3 @@
-# API Specification for Product of Online Store
 
 ## API for FRONT-END
 
