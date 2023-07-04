@@ -54,16 +54,16 @@ Return products (json):
 }
 ```
 
-    name           product name
-    description    product description
-    price          product price
-        amount              price
-        currency            currency
-    quantity       number of product units
-    page           page number requested by the client
-    size           number of products per page requested by the client
-    totalElements  total number of product types in the database (for pagination convenience)
-    totalPages     number of pages in the database (at the current size)
+name           product name
+description    product description
+price          product price
+    amount              price
+    currency            currency
+quantity       number of product units
+page           page number requested by the client
+size           number of products per page requested by the client
+totalElements  total number of product types in the database (for pagination convenience)
+totalPages     number of pages in the database (at the current size)
 
 ## API for Java client
 
