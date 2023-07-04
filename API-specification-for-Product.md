@@ -8,12 +8,13 @@ API for FRONT-END
 
     Query Parameters:
 
-        parameter         type         description                           valid parameters         optional           default
-
-        page              int          номер страницы                        any int >= 0             да                 0
-        size              int          количество продуктов на странице      any int > 0              да                 50
-        sort_attribute    string       поле для сортировки                   price, quantity          да                 price
-        sort_direction    string       направление сортировки                asc, desc                да                 desc
+| Parameter          | Type      | Required | Description                    | Valid parameters   | Default  |
+|--------------------|-----------|----------|--------------------------------|--------------------|----------|
+| page              | integer    | false    | number of the page             | any integer >= 0   | 0        |
+| size              | integer    | false    | amount of products on the page | any integer > 0    | 50       |
+| sort_attribute    | string     | false    | sorting attribute              | price, quantity    | price    |
+| sort_direction    | string     | false    | sorting direction              | asc, desc          | desc     |
+          
 
     Query example:  /api/products?page=0&size=10&sort_attribute=price&sort_direction=desc
 
