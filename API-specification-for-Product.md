@@ -2,6 +2,7 @@
 
     HTTP Method: GET
     URL: /api/products
+
     Query Parameters:
         page - номер страницы (начиная с 0)
         size - количество продуктов на странице
