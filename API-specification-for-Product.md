@@ -1,6 +1,6 @@
 # API Specification for Product Controller of Online Store
 
-## **API for FRONT-END**
+## API for FRONT-END
 
 ### 1. Получить список всех продуктов постранично с пагинацией, отсортированных по переданному атрибуту:
 
@@ -65,7 +65,7 @@
     totalElements  total number of product types in the database (for pagination convenience)
     totalPages     number of pages in the database (at the current size)
 
-## **API for Java client**
+## API for Java client
 
 ```
 import javax.annotation.Nullable;
