@@ -14,8 +14,8 @@ _Query Parameters:_
 |--------------------|-----------|----------|--------------------------------|--------------------|----------|
 | page              | integer    | false    | number of the page             | any integer >= 0   | 0        |
 | size              | integer    | false    | amount of products on the page | any integer > 0    | 50       |
-| sort_attribute    | string     | false    | sorting attribute              | price, quantity    | price    |
-| sort_direction    | string     | false    | sorting direction              | asc, desc          | desc     |
+| sort_attribute    | string     | false    | sorting attribute              | one of [price, quantity]    | price    |
+| sort_direction    | string     | false    | sorting direction              | one of [asc, desc]          | desc     |
 
 Query example: /api/products?page=0&size=10&sort_attribute=price&sort_direction=desc
 
