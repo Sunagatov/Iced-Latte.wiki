@@ -121,7 +121,7 @@ class ProductReservation {
      * ID продукта для бронирования
      */
     @NotNull
-    Integer productId;
+    UUID productId;
 
     /**
      * Количество продукта для бронирования
@@ -180,7 +180,7 @@ class FailedProductReservation {
      * ID продукта которого недостаточно на складе для бронирования
      */
     @NotNull
-    Integer insufficientProductId;
+    UUID insufficientProductId;
 
     /**
      * Актуальное количество этого продукта на складе
