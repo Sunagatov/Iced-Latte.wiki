@@ -12,7 +12,7 @@ _Query Parameters:_
 
 | Parameter          | Type      | Required | Description                    | Valid values       | Default  |
 |--------------------|-----------|----------|--------------------------------|--------------------|----------|
-| page              | integer    | false    | number of the page             | any integer >= 0   | 0        |
+| page              | integer    | false    | the number of the page             | any integer >= 0   | 0        |
 | size              | integer    | false    | amount of products on the page | any integer > 0    | 50       |
 | sort_attribute    | string     | false    | sorting attribute              | one of [price, quantity]    | price    |
 | sort_direction    | string     | false    | sorting direction              | one of [asc, desc]          | desc     |
