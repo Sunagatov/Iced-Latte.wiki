@@ -21,8 +21,7 @@ API for FRONT-END
         {
           "id": "3dc8d76a-d892-4875-8e97-ca4240929c4a",
           "name": "Arabica",
-          "description": "Arabica is a type of coffee beans growing on a coffee tree up to 6-7 meters high. The grains can be distinguished by their 
-                          convex, oblong shape, sweetish taste and strong aroma of essential oils. The finished drink is sweet and aromatic, and the 
+          "description": "A type of coffee that has a noble and mild taste with piquant sourness and exquisite aroma.
                           caffeine content does not exceed 1.5%.",
           "price": {
             "amount": 3.00,
