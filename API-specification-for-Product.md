@@ -1,7 +1,7 @@
 
 ## API for front-end
 
-### 1. Get a list of all products page by page, sorted by the passed attribute:
+### 1. Get the list of all products page by page, sorted by the passed attribute:
 
 HTTP Method: GET
 
