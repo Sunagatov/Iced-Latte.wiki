@@ -44,7 +44,7 @@ Return products (json):
         "amount": 2.00,
         "currency": "USD"
       },
-      "quantity": 20
+      "quantity": 15
     }
   ],
   "page": 0,
