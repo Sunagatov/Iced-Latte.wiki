@@ -173,7 +173,7 @@ If the client sends an invalid request, a 400 Bad Request should be returned.
 
 ## API for Java client
 
-```
+```java
 interface PaymentApi {
 
     /**
