@@ -384,4 +384,34 @@ public interface CartApi {
      * */
     ShoppingSession updateProductAmountInShoppingSessionItem(GetShoppingSessionRequest updateProductAmountInShoppingSessionItemRequest);
 }
+
+import java.math.BigDecimal;
+import java.util.Collection;
+
+/**
+ * @shoppingSessionId идентификатор покупочной сессии
+ * @itemsAmount количество items в определенной покупочной сессии
+ * @totalPrice сумма всех item вместе взятых в покупочной сессии
+ * @items все items в определенной покупочной сессии
+ */
+public record ShoppingSession(String shoppingSessionId,
+                              Integer itemsAmount,
+                              BigDecimal totalPrice,
+                              Collection<Item> items) {}
+
+
+import java.math.BigDecimal;
+
+/**
+ * @itemId идентификатор item в определенной покупочной сессии
+ * @productsAmount количество продуктов в определенном item
+ * @totalProductsPrice сумма всех продуктов вместе взятых в item
+ * @products все products в item
+ */
+public record Item(String itemId,
+                   Integer productsAmount,
+                   BigDecimal totalProductsPrice,
+                   Collection<Product> products) { }
+
+
 ```
