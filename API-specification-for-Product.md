@@ -20,7 +20,7 @@ Full query example: /api/v1/products?page=0&size=10&sort_attribute=price&sort_di
 
 Return products (json):
 
-```
+```json
 {
   "products": [
     {
@@ -67,7 +67,7 @@ totalPages     number of pages in the database (at the current size)
 
 ## API for Java client
 
-```
+```java
 import javax.annotation.Nullable;
 import javax.validation.constraints.NotEmpty;
 import javax.validation.constraints.NotNull;
