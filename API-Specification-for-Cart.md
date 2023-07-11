@@ -345,3 +345,43 @@ If the client sends an invalid request, a 400 Bad Request should be returned.
   "error": "Invalid 'itemId' value."
 }
 ```
+
+## API for Java client
+
+```java
+
+public interface CartApi {
+
+    /**
+     * Метод получения покупочной сессии (текущее состояние корзины)
+     *
+     * @param getShoppingSessionRequest запрос на получение покупочной сессии (текущее состояние корзины)
+     * @return покупочная сессия (текущее состояние корзины)
+     * */
+    ShoppingSession createReservation(GetShoppingSessionRequest getShoppingSessionRequest);
+
+    /**
+     * Метод добавление нового item в покупочную сессию (в корзины)
+     *
+     * @param addNewItemToShoppingSessionRequest запрос на добавление нового item в покупочную сессию (в корзины)
+     * @return покупочная сессия (текущее состояние корзины)
+     * */
+    ShoppingSession addNewItemToShoppingSession(GetShoppingSessionRequest addNewItemToShoppingSessionRequest);
+
+    /**
+     * Метод удаления существующего item в покупочной сессии (в корзине)
+     *
+     * @param removeItemFromShoppingSessionRequest запрос на удаления существующего item в покупочной сессии (в корзине)
+     * @return покупочная сессия (текущее состояние корзины)
+     * */
+    ShoppingSession removeItemFromShoppingSession(GetShoppingSessionRequest removeItemFromShoppingSessionRequest);
+
+    /**
+     * Метод изменения количества продуктов в определенном item в покупочной сессии (в корзине)
+     *
+     * @param updateProductAmountInShoppingSessionItemRequest запрос на изменение количества продуктов в определенном item в покупочной сессии (в корзине)
+     * @return покупочная сессия (текущее состояние корзины)
+     * */
+    ShoppingSession updateProductAmountInShoppingSessionItem(GetShoppingSessionRequest updateProductAmountInShoppingSessionItemRequest);
+}
+```
