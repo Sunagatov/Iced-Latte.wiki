@@ -1,4 +1,5 @@
 **1. Checkout Process**
+
 The system shall provide a checkout process where customers can review item details, total price, and shipping information before proceeding to make a payment.
 
 **2. Secure Payment Transactions**
