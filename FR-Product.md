@@ -1,5 +1,5 @@
 
-1. Provide an opportunity for the user to view the list of products. 
+1. Provide the ability for the user to view the list of products. 
 The user can add these products to the shopping cart for further payment.
 
 2. After the user has gone to the payment step, we reserve these products until payment.
