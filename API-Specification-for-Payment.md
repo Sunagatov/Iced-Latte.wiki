@@ -1,6 +1,6 @@
 # Specification for Payment API of Online-Store
 
-## POST .../api/v1/payment/process
+## POST .../api/v1/payment
 
 **Summary:**  
 This endpoint responsible for payment creation and processing.
